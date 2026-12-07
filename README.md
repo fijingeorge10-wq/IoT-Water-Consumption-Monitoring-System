@@ -62,6 +62,21 @@ Arduino UNO R4 WiFi
                     |
                     v
              Mobile Application
+## Circuit Diagram
+<img width="916" height="617" alt="Circuit updated" src="https://github.com/user-attachments/assets/e3025b5b-c4d1-459c-b556-524dd5b16154" />
+
+
+The hardware circuit integrates the Arduino UNO R4 WiFi,
+YF-S401 water flow sensor, display module, breadboard
+and associated electrical connections.
+
+The Arduino processes the electrical pulses generated
+by the flow sensor to calculate the water flow rate
+and cumulative water consumption.
+
+Note: The original circuit illustration shows a
+seven-segment digital display, while the implemented
+prototype uses an SSD1306 OLED display.
 
 ## Working Principle
 
